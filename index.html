@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sooraj L — Data Science & ML Developer</title>
+    <meta name="description" content="Portfolio of Sooraj L — Data Science Enthusiast, ML Developer, and BCA student at VIT. Building intelligence from data through machine learning, analytics, and innovative solutions.">
+    <meta name="keywords" content="Sooraj L, Data Science, Machine Learning, Portfolio, Developer, BCA, VIT, Python, AI">
+    <meta name="author" content="Sooraj L">
+    <meta name="theme-color" content="#0A0A0A">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Sooraj L — Data Science & ML Developer">
+    <meta property="og:description" content="Building intelligence from data. Explore my work in machine learning, data analytics, and AI.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://soo6aj.github.io">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- GSAP + Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js" defer></script>
+    
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+</head>
+<body>
+    <!-- CUSTOM CURSOR -->
+    <div id="cursor-dot" class="cursor-dot"></div>
+    <div id="cursor-outline" class="cursor-outline"></div>
+
+    <!-- GRAIN OVERLAY -->
+    <div class="grain-overlay"></div>
+
+    <!-- PRELOADER -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-text">
+                <span class="preloader-name">SOORAJ L</span>
+                <div class="preloader-line"></div>
+                <span class="preloader-tagline">PORTFOLIO — 2026</span>
+            </div>
+            <div class="preloader-counter">
+                <span id="preloader-count">0</span><span class="preloader-percent">%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- THREE.JS CANVAS -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- NAVIGATION -->
+    <nav id="navbar" class="navbar">
+        <a href="#hero" class="nav-logo" id="nav-logo">SL</a>
+        <div class="nav-links" id="nav-links">
+            <a href="#about" class="nav-link" data-index="01">About</a>
+            <a href="#skills" class="nav-link" data-index="02">Skills</a>
+            <a href="#projects" class="nav-link" data-index="03">Projects</a>
+            <a href="#experience" class="nav-link" data-index="04">Experience</a>
+            <a href="#github" class="nav-link" data-index="05">GitHub</a>
+            <a href="#contact" class="nav-link" data-index="06">Contact</a>
+        </div>
+        <button class="nav-menu-btn" id="nav-menu-btn" aria-label="Toggle menu">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="mobile-menu">
+        <div class="mobile-menu-inner">
+            <a href="#about" class="mobile-link" data-index="01">About</a>
+            <a href="#skills" class="mobile-link" data-index="02">Skills</a>
+            <a href="#projects" class="mobile-link" data-index="03">Projects</a>
+            <a href="#experience" class="mobile-link" data-index="04">Experience</a>
+            <a href="#github" class="mobile-link" data-index="05">GitHub</a>
+            <a href="#contact" class="mobile-link" data-index="06">Contact</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- ======================== HERO SECTION ======================== -->
+        <section id="hero" class="section hero-section">
+            <div class="hero-content">
+                <div class="hero-eyebrow">
+                    <span class="hero-eyebrow-line"></span>
+                    <span class="hero-eyebrow-text">DATA SCIENCE & ML DEVELOPER</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="hero-title-line"><span class="hero-title-word" data-reveal>SOORAJ</span></span>
+                    <span class="hero-title-line"><span class="hero-title-word hero-title-outline" data-reveal>L</span></span>
+                </h1>
+                <p class="hero-subtitle" data-reveal>Building Intelligence from Data</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-magnetic btn-primary" id="cta-work">
+                        <span class="btn-text">View Work</span>
+                        <span class="btn-icon">↓</span>
+                    </a>
+                    <a href="#contact" class="btn-magnetic btn-secondary" id="cta-contact">
+                        <span class="btn-text">Contact</span>
+                        <span class="btn-icon">→</span>
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator" id="scroll-indicator">
+                <span class="scroll-text">SCROLL</span>
+                <div class="scroll-line">
+                    <div class="scroll-dot"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== ABOUT SECTION ======================== -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header" data-animate>
+                    <span class="section-index">01</span>
+                    <h2 class="section-title">About</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-story" data-animate>
+                        <p class="about-lead">
+                            I don't just analyze data — <em>I listen to what it's trying to say.</em>
+                        </p>
+                        <p class="about-text">
+                            As a BCA student at the Vellore Institute of Technology, my journey into data science began with a simple curiosity: <strong>why do patterns exist in chaos?</strong> That question led me down a path of machine learning, statistical modeling, and building systems that transform raw numbers into actionable intelligence.
+                        </p>
+                        <p class="about-text">
+                            Every dataset tells a story. My job is to find it, understand it, and present it in a way that drives decisions. From predicting stock market trustworthiness to building AI-powered dashboards, I approach each problem not just as a technical challenge — but as a puzzle waiting to reveal its picture.
+                        </p>
+                        <p class="about-text">
+                            When I'm not training models or writing Python scripts, I'm exploring the intersection of technology and human insight — because the best data science isn't just about algorithms. <strong>It's about understanding people.</strong>
+                        </p>
+                    </div>
+                    <div class="about-details" data-animate>
+                        <div class="detail-item">
+                            <span class="detail-label">LOCATION</span>
+                            <span class="detail-value">Kerala, India</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">UNIVERSITY</span>
+                            <span class="detail-value">VIT — Vellore Institute of Technology</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">PROGRAM</span>
+                            <span class="detail-value">Bachelor of Computer Applications</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">FOCUS</span>
+                            <span class="detail-value">Machine Learning · Data Analytics · AI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== SKILLS SECTION ======================== -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header" data-animate>
+                    <span class="section-index">02</span>
+                    <h2 class="section-title">Skills</h2>
+                </div>
+                <div class="skills-grid" data-animate>
+                    <!-- Programming -->
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Programming</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag" data-float>Python</span>
+                            <span class="skill-tag" data-float>Java</span>
+                            <span class="skill-tag" data-float>SQL</span>
+                            <span class="skill-tag" data-float>JavaScript</span>
+                            <span class="skill-tag" data-float>HTML / CSS</span>
+                            <span class="skill-tag" data-float>R</span>
+                        </div>
+                    </div>
+                    <!-- Data Science -->
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Data Science & ML</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag" data-float>Machine Learning</span>
+                            <span class="skill-tag" data-float>Deep Learning</span>
+                            <span class="skill-tag" data-float>NLP</span>
+                            <span class="skill-tag" data-float>Data Visualization</span>
+                            <span class="skill-tag" data-float>Statistical Modeling</span>
+                            <span class="skill-tag" data-float>EDA</span>
+                            <span class="skill-tag" data-float>Feature Engineering</span>
+                            <span class="skill-tag" data-float>Time Series Analysis</span>
+                        </div>
+                    </div>
+                    <!-- Tools & Frameworks -->
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">Tools & Frameworks</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag" data-float>TensorFlow</span>
+                            <span class="skill-tag" data-float>Scikit-learn</span>
+                            <span class="skill-tag" data-float>Pandas</span>
+                            <span class="skill-tag" data-float>NumPy</span>
+                            <span class="skill-tag" data-float>Matplotlib</span>
+                            <span class="skill-tag" data-float>Plotly</span>
+                            <span class="skill-tag" data-float>Streamlit</span>
+                            <span class="skill-tag" data-float>Git / GitHub</span>
+                            <span class="skill-tag" data-float>Jupyter</span>
+                            <span class="skill-tag" data-float>VS Code</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== PROJECTS SECTION ======================== -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header" data-animate>
+                    <span class="section-index">03</span>
+                    <h2 class="section-title">Projects</h2>
+                </div>
+                
+                <!-- FEATURED PROJECT -->
+                <div class="featured-project" data-animate id="featured-project-card">
+                    <div class="featured-project-label">FEATURED PROJECT</div>
+                    <div class="featured-project-content">
+                        <h3 class="featured-project-title">Stock Market Trust<br>Classification System</h3>
+                        <p class="featured-project-desc">
+                            An end-to-end EDA and machine learning project that analyzes the trustworthiness of NSE Indian IT stocks 
+                            with an AI-powered price prediction dashboard. Combines financial feature engineering with advanced 
+                            classification models to evaluate stock reliability.
+                        </p>
+                        <div class="featured-project-meta">
+                            <div class="project-meta-block">
+                                <span class="meta-label">PROBLEM</span>
+                                <span class="meta-value">Evaluating trustworthiness of stocks for informed investment decisions using quantitative metrics</span>
+                            </div>
+                            <div class="project-meta-block">
+                                <span class="meta-label">APPROACH</span>
+                                <span class="meta-value">Feature engineering (MACD, Bollinger Bands, RSI), ML classification, interactive dashboard</span>
+                            </div>
+                        </div>
+                        <div class="featured-project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Plotly</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">yFinance</span>
+                        </div>
+                        <div class="featured-project-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">95%+</span>
+                                <span class="stat-label">Model Accuracy</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">10+</span>
+                                <span class="stat-label">Stocks Analyzed</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">5</span>
+                                <span class="stat-label">ML Models</span>
+                            </div>
+                        </div>
+                        <a href="https://github.com/soo6aj/Stock-Market-Trust-Analyzer" target="_blank" rel="noopener noreferrer" class="btn-magnetic btn-primary featured-project-btn" id="project-github-btn">
+                            <span class="btn-text">View on GitHub</span>
+                            <span class="btn-icon">↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- MORE PROJECTS (dynamically filled from GitHub) -->
+                <div id="more-projects" class="projects-grid"></div>
+            </div>
+        </section>
+
+        <!-- ======================== EXPERIENCE / EDUCATION ======================== -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <div class="section-header" data-animate>
+                    <span class="section-index">04</span>
+                    <h2 class="section-title">Journey</h2>
+                </div>
+                <div class="timeline" data-animate>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024 — Present</span>
+                            <h3 class="timeline-title">BCA — Vellore Institute of Technology</h3>
+                            <p class="timeline-desc">
+                                Pursuing Bachelor of Computer Applications with a specialization focus on Data Science and Machine Learning. 
+                                Building end-to-end ML projects, exploring AI applications, and developing analytical solutions.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025</span>
+                            <h3 class="timeline-title">Stock Market Trust Analyzer</h3>
+                            <p class="timeline-desc">
+                                Developed a comprehensive stock analysis platform featuring EDA, ML classification, 
+                                and AI-driven price prediction for NSE Indian IT stocks. Built with Python, Scikit-learn, 
+                                and Streamlit.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024</span>
+                            <h3 class="timeline-title">Data Science Journey Begins</h3>
+                            <p class="timeline-desc">
+                                Started deep-diving into Python, statistics, and machine learning fundamentals. 
+                                Built first data analysis projects and began exploring the world of predictive modeling.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== GITHUB SECTION ======================== -->
+        <section id="github" class="section github-section">
+            <div class="container">
+                <div class="section-header" data-animate>
+                    <span class="section-index">05</span>
+                    <h2 class="section-title">GitHub</h2>
+                </div>
+                <div class="github-profile" data-animate>
+                    <div class="github-stats" id="github-stats">
+                        <div class="github-stat-card">
+                            <span class="github-stat-value" id="gh-repos">—</span>
+                            <span class="github-stat-label">Public Repos</span>
+                        </div>
+                        <div class="github-stat-card">
+                            <span class="github-stat-value" id="gh-followers">—</span>
+                            <span class="github-stat-label">Followers</span>
+                        </div>
+                        <div class="github-stat-card">
+                            <span class="github-stat-value" id="gh-following">—</span>
+                            <span class="github-stat-label">Following</span>
+                        </div>
+                    </div>
+                    <div id="github-repos" class="github-repos-grid">
+                        <!-- Dynamically populated -->
+                    </div>
+                    <a href="https://github.com/soo6aj" target="_blank" rel="noopener noreferrer" class="btn-magnetic btn-secondary github-profile-btn" id="github-profile-btn">
+                        <span class="btn-text">View Full Profile</span>
+                        <span class="btn-icon">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== CONTACT SECTION ======================== -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header" data-animate>
+                    <span class="section-index">06</span>
+                    <h2 class="section-title">Contact</h2>
+                </div>
+                <div class="contact-content" data-animate>
+                    <p class="contact-lead">
+                        Have a project in mind, or just want to connect?<br>
+                        <em>Let's build something extraordinary.</em>
+                    </p>
+                    <div class="contact-grid">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="form-name" name="name" placeholder="Your Name" required autocomplete="name">
+                                <label for="form-name">Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="form-email" name="email" placeholder="Your Email" required autocomplete="email">
+                                <label for="form-email">Email</label>
+                            </div>
+                            <div class="form-group form-group-full">
+                                <textarea id="form-message" name="message" placeholder="Your Message" rows="4" required></textarea>
+                                <label for="form-message">Message</label>
+                            </div>
+                            <button type="submit" class="btn-magnetic btn-primary form-submit" id="form-submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-icon">→</span>
+                            </button>
+                        </form>
+                        <div class="contact-info">
+                            <div class="contact-info-item">
+                                <span class="contact-info-label">EMAIL</span>
+                                <a href="mailto:soo6joffcl@gmail.com" class="contact-info-value link-animated">soo6joffcl@gmail.com</a>
+                            </div>
+                            <div class="contact-info-item">
+                                <span class="contact-info-label">SOCIALS</span>
+                                <div class="social-links">
+                                    <a href="https://github.com/soo6aj" target="_blank" rel="noopener noreferrer" class="social-link link-animated" id="social-github">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                        GitHub
+                                    </a>
+                                    <a href="https://www.linkedin.com/in/soo6aj/" target="_blank" rel="noopener noreferrer" class="social-link link-animated" id="social-linkedin">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                        LinkedIn
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <span class="contact-info-label">LOCATION</span>
+                                <span class="contact-info-value">Kerala, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="footer-text">© 2026 Sooraj L — Crafted with precision</span>
+            <a href="#hero" class="footer-top link-animated" id="back-to-top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="app.js" defer></script>
+</body>
+</html>
